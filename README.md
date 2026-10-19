@@ -84,15 +84,15 @@ Systems I care about:
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- **[任务队列容量压测与验收边界](https://blog.yangyus8.top/posts/task-queue-load-test-acceptance/)**
+- **[LWE 帧流水线性能排查](https://blog.yangyus8.top/posts/lwe-frame-pipeline-performance/)**
 
-- **[LWE AppImage 图标断链与 ABI 验收](https://blog.yangyus8.top/posts/lwe-appimage-icon-linux-abi-validation/)**
+- **[WireGuard 重叠网段与精确访问控制](https://blog.yangyus8.top/posts/wireguard-overlapping-lan-access-control/)**
 
-- **[PostgreSQL 与 FFmpeg 测试提速](https://blog.yangyus8.top/posts/postgresql-ffmpeg-test-runtime/)**
+- **[LWE Scene 纹理共享与失败回滚](https://blog.yangyus8.top/posts/lwe-scene-texture-budget-rollback/)**
 
-- **[无 Git 历史服务的源码基线恢复](https://blog.yangyus8.top/posts/source-baseline-recovery-without-git/)**
+- **[LWE 长运行验收的完成状态与通过条件](https://blog.yangyus8.top/posts/lwe-reliability-completion-vs-pass/)**
 
-- **[报表字段扩展中的 NULL 与零值](https://blog.yangyus8.top/posts/report-fields-null-zero-semantics/)**
+- **[Pi 代理配置与请求路径验证](https://blog.yangyus8.top/posts/pi-http-proxy-request-verification/)**
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ More posts at: <https://blog.yangyus8.top>
