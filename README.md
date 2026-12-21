@@ -88,11 +88,11 @@ Systems I care about:
 
 - **[WireGuard 重叠网段与精确访问控制](https://blog.yangyus8.top/posts/wireguard-overlapping-lan-access-control/)**
 
-- **[LWE Scene 纹理共享与失败回滚](https://blog.yangyus8.top/posts/lwe-scene-texture-budget-rollback/)**
-
 - **[LWE 长运行验收的完成状态与通过条件](https://blog.yangyus8.top/posts/lwe-reliability-completion-vs-pass/)**
 
 - **[Pi 代理配置与请求路径验证](https://blog.yangyus8.top/posts/pi-http-proxy-request-verification/)**
+
+- **[LWE Scene 纹理共享与失败回滚](https://blog.yangyus8.top/posts/lwe-scene-texture-budget-rollback/)**
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ More posts at: <https://blog.yangyus8.top>
