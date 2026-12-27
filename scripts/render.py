@@ -117,18 +117,19 @@ def chart(data, start, stop, en, mobile, dark):
 
 def render(data, start, stop, url):
     out = {}
-    for en, lang in enumerate(("zh", "en")):
+    for lang in ("en", "zh"):
+        en = lang == "en"
         for mobile in (False, True):
             for dark in (False, True):
                 variant = ("-small" if mobile else "") + ("-dark" if dark else "")
                 svg, alt = chart(data, start, stop, en, mobile, dark)
                 out[f"assets/{lang}{variant}.svg"] = svg
         site, blog, mail, pulls, stars, other = (
-            ("Website", "Blog", "Email", "GitHub PRs", "Stars", "[中文](README.md)") if en else
-            ("个人站", "技术博客", "邮箱", "GitHub PR", "获星", "[English](README.en.md)"))
+            ("Website", "Blog", "Email", "GitHub PRs", "Stars", "[中文](README.zh-CN.md)") if en else
+            ("个人站", "技术博客", "邮箱", "GitHub PR", "获星", "[English](README.md)"))
         scope = ("All owned public non-forks including archived repositories" if en
                  else "名下全部公开非 Fork 仓库，含归档")
-        out["README.en.md" if en else "README.md"] = f"""<p><picture>
+        out["README.md" if en else "README.zh-CN.md"] = f"""<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-32db-dark.webp">
   <img width="100%" alt="YangYuS8" src="assets/profile-32db-light.webp">
 </picture></p>
@@ -142,4 +143,6 @@ def render(data, start, stop, url):
 
 <sub>[{site}](https://yangyus8.top/) · [{blog}](https://blog.yangyus8.top/) · [{mail}](mailto:YangYuS8@163.com) · [{pulls}]({url}) · [{stars}]({STARS} "{scope}") · {other}</sub>
 """
+    # Preserve existing links to the English edition without a second template.
+    out["README.en.md"] = out["README.md"]
     return out

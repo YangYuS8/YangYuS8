@@ -30,7 +30,7 @@ jobs:
         run: python3 -B scripts/sync.py
       - name: Commit changed profile files
         run: |
-          git add -- README.md README.en.md assets/data.json 'assets/*.svg'
+          git add -- README.md README.en.md README.zh-CN.md assets/data.json 'assets/*.svg'
           if git diff --cached --quiet; then
             echo "Profile unchanged"
             exit 0

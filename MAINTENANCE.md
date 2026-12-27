@@ -7,6 +7,6 @@
 - 按当前仓库主语言取前七，其余及未识别语言归入其他。每笔代表一条 PR，按合并时间排列。银色为名下仓库，冰蓝为其他账号或组织。在 `assets/data.json` 中分别记为 o 和 x，空语言名为其他。图反映 PR 分布，不衡量熟练度。
 - 星数是名下全部公开非 Fork 仓库当前星数之和，含归档。仓库转移、可见性及主语言变化、取消星标或搜索索引更新均可能改变数据。
 
-在已登录 GitHub CLI 且有 Python 3.11+ 的环境运行 `python -B -m unittest discover -s scripts` 和 `python -B scripts/sync.py`。改版请编辑 `scripts/render.py`，两份 README 和图均由同一份数据生成。
+在已登录 GitHub CLI 且有 Python 3.11+ 的环境运行 `python -B -m unittest discover -s scripts` 和 `python -B scripts/sync.py`。改版请编辑 `scripts/render.py`。英文主页 `README.md`、中文页 `README.zh-CN.md` 及图表共用同一份数据。为保留旧链接，生成器将英文主页原样写入 `README.en.md`，无需单独维护。
 
 若 API 报错、分页缺失、同年 PR 突然归零或星数全部消失，任务会失败并保留上次发布。检查运行日志和公开范围后重试。若确认全部归零属实，可在本地移走旧的 `assets/data.json` 后重新生成并检查差异。需要恢复旧主页与博客同步时，从 `bef329be196d2fb1ae192e01c7f799017d316081` 取回 README 和旧工作流，并在同一提交中移除本版新增文件。

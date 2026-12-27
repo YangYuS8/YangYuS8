@@ -90,9 +90,11 @@ class SyncTests(unittest.TestCase):
             stars = page([STAR], repos=True)
             api.side_effect = [stars, stars, page([])]
             sync.generate(START, root)
-            self.assertIn("尚无完整统计日", (root / "README.md").read_text(encoding="utf8"))
+            self.assertIn("No complete day", (root / "README.md").read_text(encoding="utf8"))
+            self.assertIn("尚无完整统计日", (root / "README.zh-CN.md").read_text(encoding="utf8"))
             sync.generate(END, root)
-            self.assertIn("暂无", (root / "README.md").read_text(encoding="utf8"))
+            self.assertIn("No merged public PRs", (root / "README.md").read_text(encoding="utf8"))
+            self.assertIn("暂无", (root / "README.zh-CN.md").read_text(encoding="utf8"))
             for i in range(2):
                 api.side_effect = [stars, page([PR])]
                 sync.generate(END + timedelta(days=i), root)
@@ -111,6 +113,33 @@ class SyncTests(unittest.TestCase):
             sync.generate(START.replace(year=2033), root)
             state = json.loads((root / "assets/data.json").read_bytes())
             self.assertEqual((state["year"], state["pulls"]), (2033, 0))
+
+    @patch("sync.request")
+    def test_english_default_and_translations_track_updates(self, api):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "assets").mkdir()
+            for count in (1, 2):
+                api.side_effect = [
+                    page([dict(STAR, stargazerCount=count + 3)], repos=True),
+                    page([dict(PR, id=f"p{i}") for i in range(count)])]
+                sync.generate(START + timedelta(days=count), root)
+                en = (root / "README.md").read_text(encoding="utf8")
+                zh = (root / "README.zh-CN.md").read_text(encoding="utf8")
+                self.assertEqual(en, (root / "README.en.md").read_text(encoding="utf8"))
+                self.assertIn("[中文](README.zh-CN.md)", en)
+                self.assertIn("[English](README.md)", zh)
+                self.assertIn(f"PRs merged {count}", en)
+                self.assertIn(f"已合并 PR {count}", zh)
+                self.assertIn(f"Stars received {count + 3}", en)
+                self.assertIn(f"累计获星 {count + 3}", zh)
+                self.assertEqual(en.split("[GitHub PRs](")[1].split(")")[0],
+                                 zh.split("[GitHub PR](")[1].split(")")[0])
+                for lang, doc in (("en", en), ("zh", zh)):
+                    for suffix in ("", "-dark", "-small", "-small-dark"):
+                        path = f"assets/{lang}{suffix}.svg"
+                        self.assertIn(path, doc)
+                        self.assertEqual(len(ElementTree.parse(root / path).findall("{*}rect")), count)
 
     def test_marks_and_escaping(self):
         data = dict(pulls=501, repositories=2, stars=4, sources=1,
