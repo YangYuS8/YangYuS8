@@ -1,0 +1,42 @@
+{
+  "year": 2026,
+  "pulls": 194,
+  "repositories": 20,
+  "stars": 242,
+  "sources": 65,
+  "rows": [
+    [
+      "Rust",
+      "xxooooooooooooooooooooooooooxxxxxxooooooooooooo"
+    ],
+    [
+      "C#",
+      "ooooooooooooooooooooooooooooooooooo"
+    ],
+    [
+      "Go",
+      "xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    ],
+    [
+      "TypeScript",
+      "ooooooooooooooooooooooo"
+    ],
+    [
+      "Astro",
+      "oooooooooooooooooooooo"
+    ],
+    [
+      "GDScript",
+      "ooooooooooooooooooooo"
+    ],
+    [
+      "Python",
+      "oooooooooo"
+    ],
+    [
+      "",
+      "xxxxoxox"
+    ]
+  ],
+  "before": "2026-12-28T00:00:00+08:00"
+}

@@ -1,0 +1,42 @@
+name: Refresh public profile
+
+on:
+  schedule:
+    - cron: '37 19 * * *' # 03:37 Beijing time
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: public-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'YangYuS8/YangYuS8' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Test collection and rendering
+        run: python3 -B -m unittest discover -s scripts
+      - name: Fetch and validate public data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B scripts/sync.py
+      - name: Commit changed profile files
+        run: |
+          git add -- README.md README.en.md assets/data.json 'assets/*.svg'
+          if git diff --cached --quiet; then
+            echo "Profile unchanged"
+            exit 0
+          fi
+          git diff --cached --check
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m "Refresh public profile statistics"
+          git push origin HEAD:refs/heads/main
