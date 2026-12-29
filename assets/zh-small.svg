@@ -136,7 +136,7 @@
 <rect x="203.81" y="179" width="2.98" height="11" rx=".35" transform="translate(41.17) skewX(-12.95)" fill="#187aec"/>
 <rect x="208.53" y="179" width="2.98" height="11" rx=".35" transform="translate(41.17) skewX(-12.95)" fill="#187aec"/>
 <text x="0" y="207" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="start" font-weight="400">TypeScript</text>
-<text x="336" y="207" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="end" font-weight="600">23</text>
+<text x="336" y="207" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="end" font-weight="600">26</text>
 <rect x="81.00" y="197" width="2.98" height="11" rx=".35" transform="translate(45.31) skewX(-12.95)" fill="#606b7a"/>
 <rect x="85.72" y="197" width="2.98" height="11" rx=".35" transform="translate(45.31) skewX(-12.95)" fill="#606b7a"/>
 <rect x="90.45" y="197" width="2.98" height="11" rx=".35" transform="translate(45.31) skewX(-12.95)" fill="#606b7a"/>
@@ -160,8 +160,11 @@
 <rect x="175.47" y="197" width="2.98" height="11" rx=".35" transform="translate(45.31) skewX(-12.95)" fill="#606b7a"/>
 <rect x="180.19" y="197" width="2.98" height="11" rx=".35" transform="translate(45.31) skewX(-12.95)" fill="#606b7a"/>
 <rect x="184.91" y="197" width="2.98" height="11" rx=".35" transform="translate(45.31) skewX(-12.95)" fill="#606b7a"/>
-<text x="0" y="225" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="start" font-weight="400">Astro</text>
-<text x="336" y="225" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="end" font-weight="600">22</text>
+<rect x="189.64" y="197" width="2.98" height="11" rx=".35" transform="translate(45.31) skewX(-12.95)" fill="#606b7a"/>
+<rect x="194.36" y="197" width="2.98" height="11" rx=".35" transform="translate(45.31) skewX(-12.95)" fill="#606b7a"/>
+<rect x="199.09" y="197" width="2.98" height="11" rx=".35" transform="translate(45.31) skewX(-12.95)" fill="#606b7a"/>
+<text x="0" y="225" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="start" font-weight="400">GDScript</text>
+<text x="336" y="225" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="end" font-weight="600">21</text>
 <rect x="81.00" y="215" width="2.98" height="11" rx=".35" transform="translate(49.45) skewX(-12.95)" fill="#606b7a"/>
 <rect x="85.72" y="215" width="2.98" height="11" rx=".35" transform="translate(49.45) skewX(-12.95)" fill="#606b7a"/>
 <rect x="90.45" y="215" width="2.98" height="11" rx=".35" transform="translate(49.45) skewX(-12.95)" fill="#606b7a"/>
@@ -183,9 +186,8 @@
 <rect x="166.02" y="215" width="2.98" height="11" rx=".35" transform="translate(49.45) skewX(-12.95)" fill="#606b7a"/>
 <rect x="170.74" y="215" width="2.98" height="11" rx=".35" transform="translate(49.45) skewX(-12.95)" fill="#606b7a"/>
 <rect x="175.47" y="215" width="2.98" height="11" rx=".35" transform="translate(49.45) skewX(-12.95)" fill="#606b7a"/>
-<rect x="180.19" y="215" width="2.98" height="11" rx=".35" transform="translate(49.45) skewX(-12.95)" fill="#606b7a"/>
-<text x="0" y="243" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="start" font-weight="400">GDScript</text>
-<text x="336" y="243" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="end" font-weight="600">21</text>
+<text x="0" y="243" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="start" font-weight="400">Astro</text>
+<text x="336" y="243" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="end" font-weight="600">19</text>
 <rect x="81.00" y="233" width="2.98" height="11" rx=".35" transform="translate(53.59) skewX(-12.95)" fill="#606b7a"/>
 <rect x="85.72" y="233" width="2.98" height="11" rx=".35" transform="translate(53.59) skewX(-12.95)" fill="#606b7a"/>
 <rect x="90.45" y="233" width="2.98" height="11" rx=".35" transform="translate(53.59) skewX(-12.95)" fill="#606b7a"/>
@@ -205,8 +207,6 @@
 <rect x="156.57" y="233" width="2.98" height="11" rx=".35" transform="translate(53.59) skewX(-12.95)" fill="#606b7a"/>
 <rect x="161.30" y="233" width="2.98" height="11" rx=".35" transform="translate(53.59) skewX(-12.95)" fill="#606b7a"/>
 <rect x="166.02" y="233" width="2.98" height="11" rx=".35" transform="translate(53.59) skewX(-12.95)" fill="#606b7a"/>
-<rect x="170.74" y="233" width="2.98" height="11" rx=".35" transform="translate(53.59) skewX(-12.95)" fill="#606b7a"/>
-<rect x="175.47" y="233" width="2.98" height="11" rx=".35" transform="translate(53.59) skewX(-12.95)" fill="#606b7a"/>
 <text x="0" y="261" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="start" font-weight="400">Python</text>
 <text x="336" y="261" font-family="Consolas,monospace" font-size="11.4" fill="#1a2737" text-anchor="end" font-weight="600">10</text>
 <rect x="81.00" y="251" width="2.98" height="11" rx=".35" transform="translate(57.73) skewX(-12.95)" fill="#606b7a"/>
@@ -229,7 +229,7 @@
 <rect x="104.62" y="269" width="2.98" height="11" rx=".35" transform="translate(61.87) skewX(-12.95)" fill="#187aec"/>
 <rect x="109.34" y="269" width="2.98" height="11" rx=".35" transform="translate(61.87) skewX(-12.95)" fill="#606b7a"/>
 <rect x="114.06" y="269" width="2.98" height="11" rx=".35" transform="translate(61.87) skewX(-12.95)" fill="#187aec"/>
-<text x="0" y="303" font-family="inherit" font-size="11.5" fill="#52647a" text-anchor="start" font-weight="400">2026.01.01 – 12.27  UTC+8</text>
+<text x="0" y="303" font-family="inherit" font-size="11.5" fill="#52647a" text-anchor="start" font-weight="400">2026.01.01 – 12.28  UTC+8</text>
 <text x="0" y="321" font-family="inherit" font-size="11.5" fill="#52647a" text-anchor="start" font-weight="400">每一笔对应一条我发起并已合并的公开 PR。</text>
 <path d="M0 340H336" stroke="#d5dee9"/>
 </svg>
