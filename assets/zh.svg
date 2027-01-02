@@ -16,7 +16,7 @@
 <text x="584" y="121" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">名下 0</text>
 <path d="M650 112h9l-2 9h-9z" fill="#187aec"/>
 <text x="663" y="121" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">其他 0</text>
-<text x="0" y="152" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">2027.01.01  UTC+8</text>
-<text x="195" y="152" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">今年尚无完整统计日。</text>
+<text x="0" y="152" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">2027.01.01 – 01.01  UTC+8</text>
+<text x="195" y="152" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">这段时间暂无我发起并已合并的公开 PR。</text>
 <path d="M0 171H720" stroke="#d5dee9"/>
 </svg>

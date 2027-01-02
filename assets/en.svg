@@ -16,7 +16,7 @@
 <text x="584" y="121" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">Own 0</text>
 <path d="M650 112h9l-2 9h-9z" fill="#187aec"/>
 <text x="663" y="121" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">Other 0</text>
-<text x="0" y="152" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">2027.01.01  UTC+8</text>
-<text x="195" y="152" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">No complete day yet this year.</text>
+<text x="0" y="152" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">2027.01.01 – 01.01  UTC+8</text>
+<text x="195" y="152" font-family="inherit" font-size="12.5" fill="#52647a" text-anchor="start" font-weight="400">No merged public PRs I opened in this period.</text>
 <path d="M0 171H720" stroke="#d5dee9"/>
 </svg>
